@@ -1,0 +1,2 @@
+# Idk
+VIBE CODED THIS IS 100% AI
